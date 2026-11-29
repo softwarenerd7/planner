@@ -158,8 +158,8 @@
   "cs": {
     "language": "Czech",
     "total_strings": 924,
-    "translated_strings": 307,
-    "translated_percent": 33.2
+    "translated_strings": 320,
+    "translated_percent": 34.6
   },
   "cv": {
     "language": "Chuvash",
@@ -266,8 +266,8 @@
   "ja": {
     "language": "Japanese",
     "total_strings": 918,
-    "translated_strings": 285,
-    "translated_percent": 31.0
+    "translated_strings": 507,
+    "translated_percent": 55.2
   },
   "jv": {
     "language": "Javanese",
