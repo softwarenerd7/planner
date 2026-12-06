@@ -68,8 +68,8 @@
   "pt_BR": {
     "language": "Portuguese (Brazil)",
     "total_strings": 926,
-    "translated_strings": 921,
-    "translated_percent": 99.4
+    "translated_strings": 926,
+    "translated_percent": 100.0
   },
   "ru": {
     "language": "Russian",
@@ -98,8 +98,8 @@
   "hr": {
     "language": "Croatian",
     "total_strings": 919,
-    "translated_strings": 781,
-    "translated_percent": 84.9
+    "translated_strings": 809,
+    "translated_percent": 88.0
   },
   "af": {
     "language": "Afrikaans",
