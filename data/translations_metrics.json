@@ -68,8 +68,8 @@
   "pt_BR": {
     "language": "Portuguese (Brazil)",
     "total_strings": 948,
-    "translated_strings": 929,
-    "translated_percent": 97.9
+    "translated_strings": 948,
+    "translated_percent": 100.0
   },
   "ru": {
     "language": "Russian",
@@ -158,8 +158,8 @@
   "cs": {
     "language": "Czech",
     "total_strings": 947,
-    "translated_strings": 347,
-    "translated_percent": 36.6
+    "translated_strings": 364,
+    "translated_percent": 38.4
   },
   "cv": {
     "language": "Chuvash",
