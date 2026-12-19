@@ -74,8 +74,8 @@
   "ru": {
     "language": "Russian",
     "total_strings": 981,
-    "translated_strings": 898,
-    "translated_percent": 91.5
+    "translated_strings": 932,
+    "translated_percent": 95.0
   },
   "sk": {
     "language": "Slovak",
@@ -92,8 +92,8 @@
   "zh": {
     "language": "Chinese (Simplified Han script)",
     "total_strings": 973,
-    "translated_strings": 889,
-    "translated_percent": 91.3
+    "translated_strings": 890,
+    "translated_percent": 91.4
   },
   "hr": {
     "language": "Croatian",
@@ -266,8 +266,8 @@
   "ja": {
     "language": "Japanese",
     "total_strings": 962,
-    "translated_strings": 773,
-    "translated_percent": 80.3
+    "translated_strings": 809,
+    "translated_percent": 84.0
   },
   "jv": {
     "language": "Javanese",
