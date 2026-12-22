@@ -1,511 +1,511 @@
 {
   "nl": {
     "language": "Dutch",
-    "total_strings": 976,
+    "total_strings": 980,
     "translated_strings": 921,
-    "translated_percent": 94.3
+    "translated_percent": 93.9
   },
   "tr": {
     "language": "Turkish",
-    "total_strings": 987,
+    "total_strings": 991,
     "translated_strings": 919,
-    "translated_percent": 93.1
+    "translated_percent": 92.7
   },
   "en": {
     "language": "English",
-    "total_strings": 988,
-    "translated_strings": 988,
+    "total_strings": 992,
+    "translated_strings": 992,
     "translated_percent": 100.0
   },
   "bg": {
     "language": "Bulgarian",
-    "total_strings": 948,
+    "total_strings": 952,
     "translated_strings": 471,
-    "translated_percent": 49.6
+    "translated_percent": 49.4
   },
   "de": {
     "language": "German",
-    "total_strings": 976,
+    "total_strings": 980,
     "translated_strings": 914,
-    "translated_percent": 93.6
+    "translated_percent": 93.2
   },
   "es": {
     "language": "Spanish",
-    "total_strings": 975,
+    "total_strings": 979,
     "translated_strings": 975,
-    "translated_percent": 100.0
+    "translated_percent": 99.5
   },
   "fr": {
     "language": "French",
-    "total_strings": 968,
-    "translated_strings": 748,
-    "translated_percent": 77.2
+    "total_strings": 972,
+    "translated_strings": 769,
+    "translated_percent": 79.1
   },
   "hi": {
     "language": "Hindi",
-    "total_strings": 948,
+    "total_strings": 952,
     "translated_strings": 441,
-    "translated_percent": 46.5
+    "translated_percent": 46.3
   },
   "ka": {
     "language": "Georgian",
-    "total_strings": 981,
+    "total_strings": 985,
     "translated_strings": 565,
-    "translated_percent": 57.5
+    "translated_percent": 57.3
   },
   "kk": {
     "language": "Kazakh",
-    "total_strings": 948,
+    "total_strings": 952,
     "translated_strings": 469,
-    "translated_percent": 49.4
+    "translated_percent": 49.2
   },
   "ko": {
     "language": "Korean",
-    "total_strings": 948,
+    "total_strings": 952,
     "translated_strings": 420,
-    "translated_percent": 44.3
+    "translated_percent": 44.1
   },
   "pt_BR": {
     "language": "Portuguese (Brazil)",
-    "total_strings": 975,
-    "translated_strings": 963,
-    "translated_percent": 98.7
+    "total_strings": 979,
+    "translated_strings": 970,
+    "translated_percent": 99.0
   },
   "ru": {
     "language": "Russian",
-    "total_strings": 988,
+    "total_strings": 992,
     "translated_strings": 932,
-    "translated_percent": 94.3
+    "translated_percent": 93.9
   },
   "sk": {
     "language": "Slovak",
-    "total_strings": 948,
+    "total_strings": 952,
     "translated_strings": 458,
-    "translated_percent": 48.3
+    "translated_percent": 48.1
   },
   "uk": {
     "language": "Ukrainian",
-    "total_strings": 986,
+    "total_strings": 990,
     "translated_strings": 855,
-    "translated_percent": 86.7
+    "translated_percent": 86.3
   },
   "zh": {
     "language": "Chinese (Simplified Han script)",
-    "total_strings": 980,
+    "total_strings": 984,
     "translated_strings": 890,
-    "translated_percent": 90.8
+    "translated_percent": 90.4
   },
   "hr": {
     "language": "Croatian",
-    "total_strings": 968,
+    "total_strings": 972,
     "translated_strings": 809,
-    "translated_percent": 83.5
+    "translated_percent": 83.2
   },
   "af": {
     "language": "Afrikaans",
-    "total_strings": 948,
+    "total_strings": 952,
     "translated_strings": 0,
     "translated_percent": 0.0
   },
   "ak": {
     "language": "Akan",
-    "total_strings": 948,
+    "total_strings": 952,
     "translated_strings": 0,
     "translated_percent": 0.0
   },
   "ar": {
     "language": "Arabic",
-    "total_strings": 974,
+    "total_strings": 978,
     "translated_strings": 112,
     "translated_percent": 11.4
   },
   "az": {
     "language": "Azerbaijani",
-    "total_strings": 948,
+    "total_strings": 952,
     "translated_strings": 0,
     "translated_percent": 0.0
   },
   "be": {
     "language": "Belarusian",
-    "total_strings": 948,
+    "total_strings": 952,
     "translated_strings": 0,
     "translated_percent": 0.0
   },
   "bn": {
     "language": "Bengali",
-    "total_strings": 948,
+    "total_strings": 952,
     "translated_strings": 0,
     "translated_percent": 0.0
   },
   "bs": {
     "language": "Bosnian",
-    "total_strings": 948,
+    "total_strings": 952,
     "translated_strings": 0,
     "translated_percent": 0.0
   },
   "ca": {
     "language": "Catalan",
-    "total_strings": 948,
+    "total_strings": 952,
     "translated_strings": 457,
-    "translated_percent": 48.2
+    "translated_percent": 48.0
   },
   "ckb": {
     "language": "Kurdish (Sorani)",
-    "total_strings": 948,
+    "total_strings": 952,
     "translated_strings": 0,
     "translated_percent": 0.0
   },
   "cs": {
     "language": "Czech",
-    "total_strings": 974,
+    "total_strings": 978,
     "translated_strings": 372,
-    "translated_percent": 38.1
+    "translated_percent": 38.0
   },
   "cv": {
     "language": "Chuvash",
-    "total_strings": 948,
+    "total_strings": 952,
     "translated_strings": 0,
     "translated_percent": 0.0
   },
   "da": {
     "language": "Danish",
-    "total_strings": 948,
+    "total_strings": 952,
     "translated_strings": 789,
-    "translated_percent": 83.2
+    "translated_percent": 82.8
   },
   "el": {
     "language": "Greek",
-    "total_strings": 948,
+    "total_strings": 952,
     "translated_strings": 80,
     "translated_percent": 8.4
   },
   "en_GB": {
     "language": "English (United Kingdom)",
-    "total_strings": 948,
+    "total_strings": 952,
     "translated_strings": 575,
-    "translated_percent": 60.6
+    "translated_percent": 60.3
   },
   "eo": {
     "language": "Esperanto",
-    "total_strings": 948,
+    "total_strings": 952,
     "translated_strings": 0,
     "translated_percent": 0.0
   },
   "et": {
     "language": "Estonian",
-    "total_strings": 970,
+    "total_strings": 974,
     "translated_strings": 589,
-    "translated_percent": 60.7
+    "translated_percent": 60.4
   },
   "eu": {
     "language": "Basque",
-    "total_strings": 948,
+    "total_strings": 952,
     "translated_strings": 1,
     "translated_percent": 0.1
   },
   "fa": {
     "language": "Persian",
-    "total_strings": 948,
+    "total_strings": 952,
     "translated_strings": 1,
     "translated_percent": 0.1
   },
   "fi": {
     "language": "Finnish",
-    "total_strings": 948,
+    "total_strings": 952,
     "translated_strings": 0,
     "translated_percent": 0.0
   },
   "ga": {
     "language": "Irish",
-    "total_strings": 948,
+    "total_strings": 952,
     "translated_strings": 0,
     "translated_percent": 0.0
   },
   "gl": {
     "language": "Galician",
-    "total_strings": 974,
+    "total_strings": 978,
     "translated_strings": 866,
-    "translated_percent": 88.9
+    "translated_percent": 88.5
   },
   "he": {
     "language": "Hebrew",
-    "total_strings": 948,
+    "total_strings": 952,
     "translated_strings": 199,
     "translated_percent": 20.9
   },
   "hu": {
     "language": "Hungarian",
-    "total_strings": 948,
+    "total_strings": 952,
     "translated_strings": 199,
     "translated_percent": 20.9
   },
   "hy": {
     "language": "Armenian",
-    "total_strings": 948,
+    "total_strings": 952,
     "translated_strings": 0,
     "translated_percent": 0.0
   },
   "id": {
     "language": "Indonesian",
-    "total_strings": 988,
+    "total_strings": 992,
     "translated_strings": 841,
-    "translated_percent": 85.1
+    "translated_percent": 84.7
   },
   "is": {
     "language": "Icelandic",
-    "total_strings": 948,
+    "total_strings": 952,
     "translated_strings": 0,
     "translated_percent": 0.0
   },
   "it": {
     "language": "Italian",
-    "total_strings": 948,
+    "total_strings": 952,
     "translated_strings": 612,
-    "translated_percent": 64.5
+    "translated_percent": 64.2
   },
   "ja": {
     "language": "Japanese",
-    "total_strings": 969,
+    "total_strings": 973,
     "translated_strings": 809,
-    "translated_percent": 83.4
+    "translated_percent": 83.1
   },
   "jv": {
     "language": "Javanese",
-    "total_strings": 948,
+    "total_strings": 952,
     "translated_strings": 0,
     "translated_percent": 0.0
   },
   "kn": {
     "language": "Kannada",
-    "total_strings": 948,
+    "total_strings": 952,
     "translated_strings": 0,
     "translated_percent": 0.0
   },
   "ku": {
     "language": "Kurdish",
-    "total_strings": 948,
+    "total_strings": 952,
     "translated_strings": 1,
     "translated_percent": 0.1
   },
   "lb": {
     "language": "Luxembourgish",
-    "total_strings": 948,
+    "total_strings": 952,
     "translated_strings": 0,
     "translated_percent": 0.0
   },
   "lg": {
     "language": "Luganda",
-    "total_strings": 948,
+    "total_strings": 952,
     "translated_strings": 0,
     "translated_percent": 0.0
   },
   "lt": {
     "language": "Lithuanian",
-    "total_strings": 948,
+    "total_strings": 952,
     "translated_strings": 0,
     "translated_percent": 0.0
   },
   "lv": {
     "language": "Latvian",
-    "total_strings": 948,
+    "total_strings": 952,
     "translated_strings": 591,
-    "translated_percent": 62.3
+    "translated_percent": 62.0
   },
   "mg": {
     "language": "Malagasy",
-    "total_strings": 948,
+    "total_strings": 952,
     "translated_strings": 0,
     "translated_percent": 0.0
   },
   "mk": {
     "language": "Macedonian",
-    "total_strings": 948,
+    "total_strings": 952,
     "translated_strings": 0,
     "translated_percent": 0.0
   },
   "mn": {
     "language": "Mongolian",
-    "total_strings": 948,
+    "total_strings": 952,
     "translated_strings": 0,
     "translated_percent": 0.0
   },
   "mr": {
     "language": "Marathi",
-    "total_strings": 948,
+    "total_strings": 952,
     "translated_strings": 0,
     "translated_percent": 0.0
   },
   "ms": {
     "language": "Malay",
-    "total_strings": 948,
+    "total_strings": 952,
     "translated_strings": 0,
     "translated_percent": 0.0
   },
   "my": {
     "language": "Burmese",
-    "total_strings": 948,
+    "total_strings": 952,
     "translated_strings": 0,
     "translated_percent": 0.0
   },
   "nb": {
     "language": "Norwegian Bokmål",
-    "total_strings": 948,
+    "total_strings": 952,
     "translated_strings": 646,
-    "translated_percent": 68.1
+    "translated_percent": 67.8
   },
   "nn": {
     "language": "Norwegian Nynorsk",
-    "total_strings": 948,
+    "total_strings": 952,
     "translated_strings": 0,
     "translated_percent": 0.0
   },
   "pa": {
     "language": "Punjabi",
-    "total_strings": 948,
+    "total_strings": 952,
     "translated_strings": 0,
     "translated_percent": 0.0
   },
   "pl": {
     "language": "Polish",
-    "total_strings": 948,
+    "total_strings": 952,
     "translated_strings": 488,
-    "translated_percent": 51.4
+    "translated_percent": 51.2
   },
   "ro": {
     "language": "Romanian",
-    "total_strings": 948,
+    "total_strings": 952,
     "translated_strings": 0,
     "translated_percent": 0.0
   },
   "sa": {
     "language": "Sanskrit",
-    "total_strings": 948,
+    "total_strings": 952,
     "translated_strings": 0,
     "translated_percent": 0.0
   },
   "si": {
     "language": "Sinhala",
-    "total_strings": 948,
+    "total_strings": 952,
     "translated_strings": 0,
     "translated_percent": 0.0
   },
   "sl": {
     "language": "Slovenian",
-    "total_strings": 976,
+    "total_strings": 980,
     "translated_strings": 885,
-    "translated_percent": 90.6
+    "translated_percent": 90.3
   },
   "sma": {
     "language": "Sami (Southern)",
-    "total_strings": 948,
+    "total_strings": 952,
     "translated_strings": 0,
     "translated_percent": 0.0
   },
   "sq": {
     "language": "Albanian",
-    "total_strings": 948,
+    "total_strings": 952,
     "translated_strings": 0,
     "translated_percent": 0.0
   },
   "sr": {
     "language": "Serbian",
-    "total_strings": 973,
+    "total_strings": 977,
     "translated_strings": 6,
     "translated_percent": 0.6
   },
   "sv": {
     "language": "Swedish",
-    "total_strings": 948,
-    "translated_strings": 175,
-    "translated_percent": 18.4
+    "total_strings": 952,
+    "translated_strings": 952,
+    "translated_percent": 100.0
   },
   "szl": {
     "language": "Silesian",
-    "total_strings": 948,
+    "total_strings": 952,
     "translated_strings": 0,
     "translated_percent": 0.0
   },
   "ta": {
     "language": "Tamil",
-    "total_strings": 948,
+    "total_strings": 952,
     "translated_strings": 0,
     "translated_percent": 0.0
   },
   "te": {
     "language": "Telugu",
-    "total_strings": 948,
+    "total_strings": 952,
     "translated_strings": 0,
     "translated_percent": 0.0
   },
   "th": {
     "language": "Thai",
-    "total_strings": 948,
+    "total_strings": 952,
     "translated_strings": 0,
     "translated_percent": 0.0
   },
   "tl": {
     "language": "Tagalog",
-    "total_strings": 948,
+    "total_strings": 952,
     "translated_strings": 0,
     "translated_percent": 0.0
   },
   "ug": {
     "language": "Uyghur",
-    "total_strings": 948,
+    "total_strings": 952,
     "translated_strings": 0,
     "translated_percent": 0.0
   },
   "ur": {
     "language": "Urdu",
-    "total_strings": 948,
+    "total_strings": 952,
     "translated_strings": 0,
     "translated_percent": 0.0
   },
   "uz": {
     "language": "Uzbek",
-    "total_strings": 948,
+    "total_strings": 952,
     "translated_strings": 0,
     "translated_percent": 0.0
   },
   "vi": {
     "language": "Vietnamese",
-    "total_strings": 975,
+    "total_strings": 979,
     "translated_strings": 703,
-    "translated_percent": 72.1
+    "translated_percent": 71.8
   },
   "zu": {
     "language": "Zulu",
-    "total_strings": 948,
+    "total_strings": 952,
     "translated_strings": 0,
     "translated_percent": 0.0
   },
   "zh_Hant": {
     "language": "Chinese (Traditional Han script)",
-    "total_strings": 948,
+    "total_strings": 952,
     "translated_strings": 808,
-    "translated_percent": 85.2
+    "translated_percent": 84.8
   },
   "kab": {
     "language": "Kabyle",
-    "total_strings": 948,
+    "total_strings": 952,
     "translated_strings": 116,
-    "translated_percent": 12.2
+    "translated_percent": 12.1
   },
   "pt_PT": {
     "language": "Portuguese (Portugal)",
-    "total_strings": 948,
+    "total_strings": 952,
     "translated_strings": 859,
-    "translated_percent": 90.6
+    "translated_percent": 90.2
   },
   "kw": {
     "language": "Cornish",
-    "total_strings": 948,
+    "total_strings": 952,
     "translated_strings": 0,
     "translated_percent": 0.0
   },
   "dum": {
     "language": "Dutch (Middle)",
-    "total_strings": 948,
+    "total_strings": 952,
     "translated_strings": 0,
     "translated_percent": 0.0
   }
