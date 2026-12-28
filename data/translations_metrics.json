@@ -92,8 +92,8 @@
   "zh": {
     "language": "Chinese (Simplified Han script)",
     "total_strings": 1015,
-    "translated_strings": 942,
-    "translated_percent": 92.8
+    "translated_strings": 1015,
+    "translated_percent": 100.0
   },
   "hr": {
     "language": "Croatian",
@@ -416,8 +416,8 @@
   "sv": {
     "language": "Swedish",
     "total_strings": 983,
-    "translated_strings": 952,
-    "translated_percent": 96.8
+    "translated_strings": 983,
+    "translated_percent": 100.0
   },
   "szl": {
     "language": "Silesian",
